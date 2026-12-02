@@ -1,5 +1,3 @@
-
-
 \# Portal Dev
 
 
@@ -35,4 +33,7 @@ organizar arquivos e publicar código na nuvem.
 Luan Guilherme Lins da Silva
 
 
+\## Status
+
+Projeto em desenvolvimento.
 
